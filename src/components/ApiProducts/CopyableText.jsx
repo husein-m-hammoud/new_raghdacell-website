@@ -13,7 +13,7 @@ const CopyableText = ({ text }) => {
   return (
     <div>
       {/* <span>{text}</span> */}
-      <span dangerouslySetInnerHTML={{ __html: text.replace(/\n/g, '<br/>') }}></span>
+      <span className="whitespace-pre-line">{text}</span>
       <button onClick={copyToClipboard}>
         {isCopied ? <FaRegCheckCircle /> : <FaRegCopy />}
       </button>
